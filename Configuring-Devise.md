@@ -14,6 +14,12 @@ Take the following steps to set up Facebook authentication
 ### Setting up the App ID and App Secret
 Open up the **`devise.rb`** and update the following section
 
+### Setting config vars in Heroku
+Please visit this [link](https://www.youtube.com/watch?v=XL9cNMMJf7A)
+
+
+
+
 ```ruby
 # ==> OmniAuth
 # Add a new OmniAuth provider. Check the wiki for more information on setting
