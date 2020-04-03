@@ -1,6 +1,6 @@
 ## Associations
 
-After scaffolding the application I add the models and run the migrations accordingly. I have finally come up with the following models, but you can refine them to suit your needs.
+After scaffolding the application, add the models and run the migrations accordingly. I have finally come up with the following models, but you can refine them to suit your needs.
 
 For a more fine-grained process, you can follow the commits' history since everything is introduced gradually.
 
